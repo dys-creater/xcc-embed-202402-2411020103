@@ -1,0 +1,12 @@
+Debug/
+Release/
+*.o
+*.d
+*.obj
+*.axf
+*.hex
+*.map
+*.elf
+*.lst
+.settings/
+*.launch
