@@ -1,0 +1,12 @@
+========================================================================
+Spark_DHT11_Web gateway
+  source        : simulator (simulator)
+  serial backend: pyserial missing, using the built-in Win32 backend
+  LAN page      : http://172.20.10.6:8765/
+  loopback page : http://127.0.0.1:8766/
+  raw lines     : telnet 172.20.10.6 9000   (read only)
+  history       : 180 samples, memory only
+  auto sync     : every 60 s
+  !! SOFTWARE SIMULATION - values do not come from the DHT11 !!
+  Ctrl+C to stop
+========================================================================
